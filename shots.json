@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena.jpg", "query": "?shot=arena&seed=20261226&a=sprint-v1&b=taktik-v2&step=12" },
+  { "name": "2-replay.jpg", "query": "?shot=replay&seed=20261226&a=sprint-v1&b=taktik-v2&step=9" },
+  { "name": "3-leaderboard.jpg", "query": "?shot=leaderboard" },
+  { "name": "4-compare.jpg", "query": "?shot=compare&x=taktik-v1&y=taktik-v2&opps=sprint-v1,marge-v2,zufall-v2" }
+]
